@@ -1,0 +1,16 @@
+# Virtual envs
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts (PyInstaller, etc.)
+myapp/build/
+myapp/dist/
+*.spec
+!myapp/app.spec
